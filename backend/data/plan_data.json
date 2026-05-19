@@ -1,0 +1,181 @@
+
+
+{
+  "discovery": {
+    "KeyCare Core": {
+      "monthly_premium": {
+        "single": 0,
+        "family_2": 0,
+        "family_3": 0,
+        "family_4": 0,
+        "family_5plus": 0
+      },
+      "annual_hospital_limit": 0,
+      "gp_visits_per_year": 0,
+      "specialist_limit_per_year": 0,
+      "chronic_medication_limit": 0,
+      "co_payment_hospital": 0,
+      "co_payment_specialist": 0,
+      "savings_account_annual": 0,
+      "above_threshold_benefit": 0,
+      "network": "KeyCare network only",
+      "pmb_covered": true
+    },
+    "Coastal Core": {
+      "monthly_premium": {
+        "single": 0,
+        "family_2": 0,
+        "family_3": 0,
+        "family_4": 0,
+        "family_5plus": 0
+      },
+      "annual_hospital_limit": 0,
+      "gp_visits_per_year": 0,
+      "specialist_limit_per_year": 0,
+      "chronic_medication_limit": 0,
+      "co_payment_hospital": 0,
+      "co_payment_specialist": 0,
+      "savings_account_annual": 0,
+      "above_threshold_benefit": 0,
+      "network": "Coastal network",
+      "pmb_covered": true
+    },
+    "Executive": {
+      "monthly_premium": {
+        "single": 0,
+        "family_2": 0,
+        "family_3": 0,
+        "family_4": 0,
+        "family_5plus": 0
+      },
+      "annual_hospital_limit": 0,
+      "gp_visits_per_year": 0,
+      "specialist_limit_per_year": 0,
+      "chronic_medication_limit": 0,
+      "co_payment_hospital": 0,
+      "co_payment_specialist": 0,
+      "savings_account_annual": 0,
+      "above_threshold_benefit": 0,
+      "network": "All private hospitals",
+      "pmb_covered": true
+    }
+  },
+  "bonitas": {
+    "BonStart": {
+      "monthly_premium": {
+        "single": 0,
+        "family_2": 0,
+        "family_3": 0,
+        "family_4": 0,
+        "family_5plus": 0
+      },
+      "annual_hospital_limit": 0,
+      "gp_visits_per_year": 0,
+      "specialist_limit_per_year": 0,
+      "chronic_medication_limit": 0,
+      "co_payment_hospital": 0,
+      "co_payment_specialist": 0,
+      "savings_account_annual": 0,
+      "above_threshold_benefit": 0,
+      "network": "Designated providers",
+      "pmb_covered": true
+    },
+    "BonEssential": {
+      "monthly_premium": {
+        "single": 0,
+        "family_2": 0,
+        "family_3": 0,
+        "family_4": 0,
+        "family_5plus": 0
+      },
+      "annual_hospital_limit": 0,
+      "gp_visits_per_year": 0,
+      "specialist_limit_per_year": 0,
+      "chronic_medication_limit": 0,
+      "co_payment_hospital": 0,
+      "co_payment_specialist": 0,
+      "savings_account_annual": 0,
+      "above_threshold_benefit": 0,
+      "network": "Designated providers",
+      "pmb_covered": true
+    },
+    "BonComplete": {
+      "monthly_premium": {
+        "single": 0,
+        "family_2": 0,
+        "family_3": 0,
+        "family_4": 0,
+        "family_5plus": 0
+      },
+      "annual_hospital_limit": 0,
+      "gp_visits_per_year": 0,
+      "specialist_limit_per_year": 0,
+      "chronic_medication_limit": 0,
+      "co_payment_hospital": 0,
+      "co_payment_specialist": 0,
+      "savings_account_annual": 0,
+      "above_threshold_benefit": 0,
+      "network": "All private hospitals",
+      "pmb_covered": true
+    }
+  },
+  "momentum": {
+    "Ingwe": {
+      "monthly_premium": {
+        "single": 0,
+        "family_2": 0,
+        "family_3": 0,
+        "family_4": 0,
+        "family_5plus": 0
+      },
+      "annual_hospital_limit": 0,
+      "gp_visits_per_year": 0,
+      "specialist_limit_per_year": 0,
+      "chronic_medication_limit": 0,
+      "co_payment_hospital": 0,
+      "co_payment_specialist": 0,
+      "savings_account_annual": 0,
+      "above_threshold_benefit": 0,
+      "network": "Designated providers",
+      "pmb_covered": true
+    },
+    "Evolve": {
+      "monthly_premium": {
+        "single": 0,
+        "family_2": 0,
+        "family_3": 0,
+        "family_4": 0,
+        "family_5plus": 0
+      },
+      "annual_hospital_limit": 0,
+      "gp_visits_per_year": 0,
+      "specialist_limit_per_year": 0,
+      "chronic_medication_limit": 0,
+      "co_payment_hospital": 0,
+      "co_payment_specialist": 0,
+      "savings_account_annual": 0,
+      "above_threshold_benefit": 0,
+      "network": "Designated providers",
+      "pmb_covered": true
+    },
+    "Summit": {
+      "monthly_premium": {
+        "single": 0,
+        "family_2": 0,
+        "family_3": 0,
+        "family_4": 0,
+        "family_5plus": 0
+      },
+      "annual_hospital_limit": 0,
+      "gp_visits_per_year": 0,
+      "specialist_limit_per_year": 0,
+      "chronic_medication_limit": 0,
+      "co_payment_hospital": 0,
+      "co_payment_specialist": 0,
+      "savings_account_annual": 0,
+      "above_threshold_benefit": 0,
+      "network": "All private hospitals",
+      "pmb_covered": true
+    }
+  }
+}
